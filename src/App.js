@@ -63,7 +63,7 @@ function App() {
         makeRequests()
 
         setLoading(false)
-      //If nothing is found on in the hash params -> check with the server if there is a valid refresh token in the cookie
+    
       }else{
         Axios(`${process.env.REACT_APP_BACK_URI}/refresh_token`, {withCredentials: true})
           .then((response) => {
