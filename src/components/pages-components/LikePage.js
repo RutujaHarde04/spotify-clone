@@ -40,7 +40,7 @@ const LikePage = () => {
             .catch((error) => console.log(error))
         
         return () => source.cancel()
-    // eslint-disable-next-line
+
     }, [])
 
     const playTracks = (trackUri) => {

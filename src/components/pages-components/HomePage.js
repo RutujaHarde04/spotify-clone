@@ -24,7 +24,7 @@ export default function HomePage() {
             .catch((error) => setMessage(`ERROR: ${error}`))
         
         return () => source.cancel()
-    // eslint-disable-next-line
+
     }, [])
 
     useEffect(() => {
@@ -39,13 +39,13 @@ export default function HomePage() {
                 .catch((error) => setMessage(`ERROR: ${error}`))
             return null
         })
-    // eslint-disable-next-line
+  
     }, [collections])
 
 
     useEffect(() => {
         setplaylistMap(playlistsMap => ({...playlistsMap, ...temp}))
-    // eslint-disable-next-line
+
     }, [temp])
 
     return (
